@@ -1,0 +1,19 @@
+{
+  "name": "do-transaction-test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "wrangler dev dist/worker.js --local",
+    "test": "npm run build && node test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "wrangler": "^4.0.0",
+    "@cloudflare/workers-types": "^4.20260131.0"
+  },
+  "dependencies": {
+    "effect": "file:../effect-smol/packages/effect",
+    "@effect/sql-sqlite-do": "file:../effect-smol/packages/sql/sqlite-do"
+  }
+}

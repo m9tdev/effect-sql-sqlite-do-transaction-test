@@ -1,0 +1,19 @@
+{
+  "name": "do-transaction-test",
+  "main": "dist/worker.js",
+  "compatibility_date": "2025-01-01",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "TEST_DO",
+        "class_name": "TestDO"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["TestDO"]
+    }
+  ]
+}
